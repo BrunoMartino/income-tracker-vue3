@@ -1,0 +1,26 @@
+.income-list {
+  @apply mt-16 p-4;
+}
+
+.income-list h2 {
+  @apply text-3xl font-semibold text-center;
+}
+
+.income-item {
+  @apply relative flex bg-white rounded-md max-w-[600px] justify-evenly;
+  margin: 16px auto 30px;
+  padding: 15px 15px 15px 0px;
+}
+
+.removeItem {
+  color: #fff;
+  background-color: #ef2d2d;
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1;
+  text-align: center;
+  margin: 0 15px;
+  cursor: pointer;
+}

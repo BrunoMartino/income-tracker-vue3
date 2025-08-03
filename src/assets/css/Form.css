@@ -1,0 +1,20 @@
+form {
+  @apply flex justify-center mt-8;
+}
+
+form input {
+  @apply text-[#888] border-0 outline-none text-2xl;
+}
+
+form input:placeholder {
+  @apply text-[#aaa];
+}
+
+form input:not([type='submit']) {
+  @apply block bg-white border-0 outline-none py-1 px-3;
+}
+
+form input[type='submit'] {
+  @apply block text-white font-semibold py-1 px-3 bg-[#ffce00] cursor-pointer border-0 outline-none rounded-sm ml-4;
+  text-shadow: 0px 1px 3px rgba(0, 0, 0, 0.2);
+}

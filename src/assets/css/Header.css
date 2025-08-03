@@ -1,0 +1,12 @@
+header {
+  @apply flex justify-between items-center py-4 px-8 bg-[#313131] border-b-4 border-[#ffce00];
+}
+
+header h1 {
+  @apply text-[#eee] text-3xl;
+}
+
+header .total-income {
+  @apply bg-[#ffce00] text-[#eee] text-3xl font-bold py-2 px-3 min-w-[100px] text-center rounded-sm shadow-md;
+  text-shadow: 0px 3px 3px rgba(0, 0, 0, 0.25);
+}

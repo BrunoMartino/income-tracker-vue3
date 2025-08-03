@@ -1,0 +1,5 @@
+@import 'tailwindcss';
+
+@import './css/Header.css';
+@import './css/Form.css';
+@import './css/IncomeList.css';
